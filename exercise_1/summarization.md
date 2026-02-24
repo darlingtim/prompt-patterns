@@ -44,7 +44,9 @@ While analysts said the fourth quarter slowdown was unlikely to cause significan
 
 
 ## Weak Prompt Output for news article on Economics  
-US economic growth slowed to an annual rate of 1.4% in the fourth quarter, down from 4.4%, as consumer spending cooled and a government shutdown sharply reduced public spending. Despite trade volatility, tariffs, inflation, and policy shifts, the economy grew 2.2% for the year, showing underlying resilience. However, rising inflation—measured by the PCE index at 2.9%—may make the Federal Reserve cautious about cutting interest rates. 
+US economic growth slowed to an annual rate of 1.4% in the fourth quarter, down from 4.4%, as consumer spending cooled and a government shutdown sharply reduced public spending.  
+Despite trade volatility, tariffs, inflation, and policy shifts, the economy grew 2.2% for the year, showing underlying resilience.  
+However, rising inflation—measured by the PCE index at 2.9%—may make the Federal Reserve cautious about cutting interest rates. 
 
 
 ## Weak Prompt for Technical Blog on API  
