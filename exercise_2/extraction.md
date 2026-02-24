@@ -99,4 +99,9 @@ Camila Torres is a single Social Worker in Santiago at +56 9 1234 5678. Kenji Sa
 {"name":"Yusuf Ali","phone_number":"+251 91 123 4567","gender":"male","location":"Addis Ababa","occupation":"Coffee Merchant","marital_status":"married"}  
 ]
 
+## Analysis
+A strong prompt is superior to a weak prompt because it reduces ambiguity and enforces structure. By clearly specifying the required output format (e.g., a JSON array), defining exact field names, and instructing how to handle missing data (use null), it ensures consistent, machine-readable results.
+
+It also prevents unwanted conversational text or formatting, making the output directly usable in automated systems. In contrast, a weak prompt often produces inconsistent, incomplete, or improperly formatted responses that require manual cleanup and are unreliable for scaling or production use.
+
 
