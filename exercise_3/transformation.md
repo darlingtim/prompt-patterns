@@ -13,7 +13,7 @@ However, remote work also presents challenges. Communication can become more com
 
 Overall, remote work is not simply a change in location but a shift in workplace culture. When implemented thoughtfully, it can offer significant benefits to both employees and organizations while reshaping the future of work.  
 
-## Pattern 1 (Instructional)  
+## Pattern 1 (Instructional) Prompt  
  Write a 200-word explanation of remote work to aspiring / newbie developers.
 
 
@@ -27,7 +27,7 @@ One major advantage of remote work is flexibility. You often have more control o
 For new developers, building strong technical skills is important, but learning how to communicate clearly, write clean documentation, and collaborate online is equally critical. Remote work rewards independence, accountability, and continuous learning—qualities that will help you grow quickly in your development career.  
 
 
-## Pattern 2 (Comparative)  
+## Pattern 2 (Comparative) Prompt  
  Compare the effects of remote work on institutions/businesses vs employees in 5 bullet points.
 
 
